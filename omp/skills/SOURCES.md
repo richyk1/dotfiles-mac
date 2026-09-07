@@ -39,7 +39,6 @@ Scanning is non-recursive: every `<name>/SKILL.md` here is one skill.
 | prompt-lookup | personal | skills/prompt-lookup | private |
 | react-doctor | personal | skills/react-doctor | private |
 | skill-lookup | personal | skills/skill-lookup | private |
-| skills | personal | skills/skills | private |
 
 ## Updating a skill
 
