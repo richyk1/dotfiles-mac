@@ -10,7 +10,7 @@ modelRoles:
   advisor: anthropic/claude-sonnet-5:low
   slow: anthropic/claude-opus-4-8:high
   designer: anthropic/claude-opus-4-8
-  default: anthropic/claude-fable-5-1:low
+  default: openai-codex/gpt-6-astra:medium
 defaultThinkingLevel: auto
 dev:
   autoqaConsent: granted
@@ -40,3 +40,12 @@ ask:
   notify: "off"
 composer:
   shape: rule
+task:
+  agentModelOverrides:
+    reviewer: anthropic/claude-opus-5
+memory:
+  backend: mnemopi
+autolearn:
+  enabled: true
+  autoContinue: true
+steeringMode: all
