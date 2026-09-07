@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "name": "skills",
+  "name": "anki-connect",
   "owner": "intellectronica",
   "repo": "agent-skills",
   "path": "plugins/anki-connect/skills",
