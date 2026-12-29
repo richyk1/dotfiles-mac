@@ -1,16 +1,18 @@
 symbolPreset: nerd
 theme:
   dark: dark
-setupVersion: 2
+setupVersion: 3
 statusLine:
   separator: slash
   preset: minimal
 modelRoles:
-  smol: anthropic/claude-sonnet-5:low
+  smol: stencil/deepseek/deepseek-v4.1-flash:low
+  judge: stencil/jev-1.16.0
   advisor: anthropic/claude-sonnet-5:low
-  slow: anthropic/claude-opus-4-8:high
-  designer: anthropic/claude-opus-4-8
-  default: openai-codex/gpt-6-astra:medium
+  slow: anthropic/claude-opus-5-6:high
+  designer: anthropic/claude-opus-5-6
+  speech: local/phonon-31m
+  default: anthropic/claude-opus-5-6
 defaultThinkingLevel: auto
 dev:
   autoqaConsent: granted
@@ -21,17 +23,26 @@ advisor:
 skills:
   ignoredSkills:
     - brainstorming
-providers:
-  tts: local
+  includeSkills:
+    - simple-english
+    - karpathy-guidelines
+    - impeccable
 stt:
   enabled: true
-  modelName: parakeet
   submitTrigger: say-submit
 retry:
   fallbackChains:
     default:
-      - openai-codex/gpt-5.5
       - anthropic/claude-opus-4-8
+    smol:
+      - anthropic/claude-sonnet-5:low
+    speech: []
+spotlight:
+  experiment:
+    enabled: true
+    find: false
+disabledProviders:
+  - openrouter
 terminal:
   showImages: true
 completion:
@@ -40,12 +51,4 @@ ask:
   notify: "off"
 composer:
   shape: rule
-task:
-  agentModelOverrides:
-    reviewer: anthropic/claude-opus-5
-memory:
-  backend: mnemopi
-autolearn:
-  enabled: true
-  autoContinue: true
-steeringMode: all
+hideThinkingBlock: false

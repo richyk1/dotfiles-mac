@@ -19,10 +19,10 @@ dotfiles-mac/
 └── omp/                # Oh My Pi coding agent
     ├── config.yml      # model roles, skills, statusline, …
     ├── lsp.json        # custom rust-glancer LSP
+    ├── AGENTS.md       # global writing rules for every reply
     ├── agents/         # swiftui-expert subagent
-    ├── extensions/     # herdr state (TS)
     ├── commands/       # slash commands (primer, build, create)
-    ├── skills/         # 30 vendored skills (baked in)
+    ├── skills/         # 3 vendored skills (baked in)
     └── *.example       # seeded secret templates
 ```
 
@@ -56,23 +56,21 @@ _is_ editing `zsh/.zshrc` — commit from the repo to version changes.
 | **zsh** | speed-tuned oh-my-zsh (`afowler`, `git` plugin, cached compinit), lazy conda/SDKMAN, fnm + pyenv, portable `$HOME` paths; `.zprofile` = arch-agnostic `brew shellenv` + OrbStack |
 | **Ghostty** | Argonaut theme, Maple Mono NF @ 11pt (cv31–37), hidden titlebar, `macos-option-as-alt = left` (word-delete), tmux keybinds, quick-terminal toggle |
 | **AeroSpace** | 8px inner/outer gaps, `auto-reload-config`, `start-at-login` |
-| **omp** | opus/sonnet model roles, nerd statusline, advisor + STT, custom `rust-glancer` LSP, `swiftui-expert` agent, `herdr` extension, 20 vendored skills |
-| **claude** | `~/.claude/CLAUDE.md` SmallDocs context block (sdoc) |
+| **omp** | opus/sonnet model roles, nerd statusline, advisor + STT, custom `rust-glancer` LSP, `swiftui-expert` agent, global writing rules (`AGENTS.md`), 3 vendored skills |
 
 ---
 
-## Skills (30, vendored under `omp/skills/`)
+## Skills (3, vendored under `omp/skills/`)
 
 Baked into the repo so a clone works offline; symlinked to `~/.omp/agent/skills`
-(omp's native user-skills dir, auto-scanned at startup). Everything loads except
-names in `skills.ignoredSkills`.
+(omp's native user-skills dir, auto-scanned at startup). Only names listed in
+`skills.includeSkills` in `omp/config.yml` load.
 
-| Source | Skills |
-|--------|--------|
-| emilkowalski/skills | animate · animation-vocabulary · apple-design · emil-design-eng · find-animation-opportunities · improve-animations · prototype · review-animations |
-| JuliusBrussee/caveman | caveman · caveman-compress · caveman-commit · caveman-review · caveman-stats · caveman-help · cavecrew |
-| singles | karpathy-guidelines · herdr · gh-stack · impeccable (compiled) · claude-for-safari |
-| migrated from ~/.claude/skills | tldr · smalldocs · research-notes · agent-canvas · architecture-diagram · process-flow-diagram · prompt-lookup · react-doctor · skill-lookup · skills |
+| Source | Skill |
+|--------|-------|
+| AminBlg/SimpleEnglish | simple-english |
+| multica-ai/andrej-karpathy-skills | karpathy-guidelines |
+| pbakaus/impeccable | impeccable (compiled) |
 
 Provenance + per-skill update recipe: `omp/skills/SOURCES.md`.
 Slash commands (`primer`, `build`, `create`) install to `~/.omp/agent/commands/`.
@@ -94,6 +92,6 @@ Both dirs use omp's **native** `.omp` locations, not `~/.claude/` (which this se
 2. `cd ~/dev/dotfiles-mac && ./install.sh`
 3. Fill in the three secret files above.
 4. Install prereqs the configs expect: **oh-my-zsh, homebrew, fnm, pyenv**, plus
-   optional tools (`rust-glancer` for Rust LSP, `sdoc`, `herdr`, Maple Mono NF font,
+   optional tools (`rust-glancer` for Rust LSP, `sdoc`, Maple Mono NF font,
    AeroSpace).
 5. Restart Ghostty / `omp`.
