@@ -19,7 +19,7 @@ dotfiles-mac/
 └── omp/                # Oh My Pi coding agent
     ├── config.yml      # model roles, skills, statusline, …
     ├── lsp.json        # custom rust-glancer LSP
-    ├── AGENTS.md       # global writing + coding rules, always loaded
+    ├── GLOBAL-RULES.md # global writing + coding rules, main agent + subagents
     ├── agents/         # swiftui-expert subagent
     ├── commands/       # slash commands (primer, build, create)
     ├── skills/         # 3 vendored skills (baked in)
@@ -56,7 +56,7 @@ _is_ editing `zsh/.zshrc` — commit from the repo to version changes.
 | **zsh** | speed-tuned oh-my-zsh (`afowler`, `git` plugin, cached compinit), lazy SDKMAN, fnm + pyenv, portable `$HOME` paths; `.zprofile` = arch-agnostic `brew shellenv` + Kiri |
 | **Ghostty** | Argonaut theme, Maple Mono NF @ 14.5pt (cv31–37), hidden titlebar proxy icon, tmux keybinds, quick-terminal toggle |
 | **AeroSpace** | 8px inner/outer gaps, JankyBorders window borders, no start at login |
-| **omp** | opus/sonnet model roles, nerd statusline, advisor + STT, custom `rust-glancer` LSP, `swiftui-expert` agent, global writing and coding rules (`AGENTS.md`), 3 vendored skills |
+| **omp** | opus/sonnet model roles, nerd statusline, advisor + STT, custom `rust-glancer` LSP, `swiftui-expert` agent, global writing and coding rules (`GLOBAL-RULES.md`), 3 vendored skills |
 
 ---
 

@@ -26,7 +26,7 @@ link zsh/.zprofile                        "$HOME/.zprofile"
 link omp/config.yml                       "$HOME/.omp/agent/config.yml"
 link omp/lsp.json                         "$HOME/.omp/agent/lsp.json"
 link omp/agents/swiftui-expert.md         "$HOME/.omp/agent/agents/swiftui-expert.md"
-link omp/AGENTS.md                        "$HOME/.omp/agent/AGENTS.md"
+link omp/GLOBAL-RULES.md                  "$HOME/.omp/agent/GLOBAL-RULES.md"
 link omp/skills                           "$HOME/.omp/agent/skills"
 link omp/commands                         "$HOME/.omp/agent/commands"
 

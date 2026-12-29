@@ -52,3 +52,6 @@ ask:
 composer:
   shape: rule
 hideThinkingBlock: false
+contextFiles:
+  extra:
+    - GLOBAL-RULES.md

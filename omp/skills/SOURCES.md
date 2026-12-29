@@ -13,9 +13,11 @@ Scanning is non-recursive: every `<name>/SKILL.md` here is one skill.
 | karpathy-guidelines | github.com/multica-ai/andrej-karpathy-skills | skills/karpathy-guidelines | MIT |
 | impeccable | github.com/pbakaus/impeccable (built via `npx skills add`) | skills/impeccable | Apache-2.0 |
 
-`omp/AGENTS.md` holds two copied blocks: the rules from
+`omp/GLOBAL-RULES.md` holds two copied blocks: the rules from
 `prompts/system-prompt.md` in AminBlg/SimpleEnglish, and the text of
 `karpathy-guidelines/SKILL.md`. Update it by hand when either source changes.
+It loads through `contextFiles.extra` in `config.yml`, because omp does not pass
+files named `AGENTS.md` to subagents.
 
 ## Updating a skill
 
