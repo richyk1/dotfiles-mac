@@ -80,7 +80,7 @@ Both dirs use omp's **native** `.omp` locations, not `~/.claude/` (which this se
 
 ## Secrets (seeded, git-ignored — fill in real values)
 
-- `~/.zsh_secrets` — `DEEPSEEK_API_KEY`, `ANTHROPIC_API_KEY`, `GEODD_API_KEY`
+- `~/.zsh_secrets` — `DEEPSEEK_API_KEY`
 - `~/.omp/agent/models.yml` — litellm gateway key
 - `~/.omp/agent/mcp.json` — obsidian bearer token
 
