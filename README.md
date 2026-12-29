@@ -81,7 +81,6 @@ Both dirs use omp's **native** `.omp` locations, not `~/.claude/` (which this se
 ## Secrets (seeded, git-ignored — fill in real values)
 
 - `~/.zsh_secrets` — `DEEPSEEK_API_KEY`
-- `~/.omp/agent/models.yml` — litellm gateway key
 - `~/.omp/agent/mcp.json` — obsidian bearer token
 
 ---
@@ -90,7 +89,7 @@ Both dirs use omp's **native** `.omp` locations, not `~/.claude/` (which this se
 
 1. `git clone https://github.com/richyk1/dotfiles-mac ~/dev/dotfiles-mac`
 2. `cd ~/dev/dotfiles-mac && ./install.sh`
-3. Fill in the three secret files above.
+3. Fill in the two secret files above.
 4. Install prereqs the configs expect: **oh-my-zsh, homebrew, fnm, pyenv**, plus
    optional tools (`rust-glancer` for Rust LSP, `sdoc`, Maple Mono NF font,
    AeroSpace, JankyBorders (`borders`)).

@@ -32,10 +32,9 @@ link omp/commands                         "$HOME/.omp/agent/commands"
 
 # --- secret files: seeded from templates, never symlinked, never committed ---
 seed zsh/.zsh_secrets.example             "$HOME/.zsh_secrets"
-seed omp/models.yml.example               "$HOME/.omp/agent/models.yml"
 seed omp/mcp.json.example                 "$HOME/.omp/agent/mcp.json"
 
 echo
 echo "Done. Next steps on a fresh machine:"
-echo "  1. Fill in real secrets: ~/.zsh_secrets, ~/.omp/agent/models.yml, ~/.omp/agent/mcp.json"
+echo "  1. Fill in real secrets: ~/.zsh_secrets, ~/.omp/agent/mcp.json"
 echo "  2. Install prereqs the .zshrc expects: oh-my-zsh, homebrew, fnm, pyenv."
