@@ -33,7 +33,6 @@ export DENO_INSTALL="$HOME/.deno"
 export PYENV_ROOT="$HOME/.pyenv"
 export LDFLAGS="-L/opt/homebrew/opt/llvm/lib"
 export CPPFLAGS="-I/opt/homebrew/opt/llvm/include"
-# secrets sourced from ~/.zsh_secrets (git-ignored); see zsh/.zsh_secrets.example
 
 # Optimized PATH construction
 path=(
@@ -60,12 +59,10 @@ path=(
     /Library/Apple/usr/bin
     /Library/TeX/texbin
     /Applications/Ghostty.app/Contents/MacOS
-    ~/.orbstack/bin
     ~/android-sdk/tools
     ~/android-sdk/platform-tools
     ~/android-sdk/cmdline-tools/7.0/bin
     ~/.spicetify
-    ~/Documents/Github/bin
     ~/.maestro/bin
     ~/Downloads/premake-5.0.0-beta2-macosx
     ~/Downloads/ghidra_11.0_PUBLIC/
@@ -78,23 +75,6 @@ export PATH
 
 # Node version manager: fnm
 eval "$(fnm env --shell zsh --use-on-cd)"
-
-# Lazy load conda
-conda() {
-  unset -f conda
-  __conda_setup="$('/opt/anaconda3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
-  if [ $? -eq 0 ]; then
-      eval "$__conda_setup"
-  else
-      if [ -f "/opt/anaconda3/etc/profile.d/conda.sh" ]; then
-          . "/opt/anaconda3/etc/profile.d/conda.sh"
-      else
-          export PATH="/opt/anaconda3/bin:$PATH"
-      fi
-  fi
-  unset __conda_setup
-  conda "$@"
-}
 
 # Lazy load SDKMAN
 sdk() {
@@ -156,3 +136,9 @@ export VEYRA_SIGN_IDENTITY="Apple Development: Ricards Kasendu (W3G22P8L8Q)"
 
 # added by the sdoc installer
 export PATH="$HOME/.sdocs/bin:$PATH"
+
+. "$HOME/.local/bin/env"
+
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac

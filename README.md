@@ -53,9 +53,9 @@ _is_ editing `zsh/.zshrc` — commit from the repo to version changes.
 
 | Area | Highlights |
 |------|-----------|
-| **zsh** | speed-tuned oh-my-zsh (`afowler`, `git` plugin, cached compinit), lazy conda/SDKMAN, fnm + pyenv, portable `$HOME` paths; `.zprofile` = arch-agnostic `brew shellenv` + OrbStack |
-| **Ghostty** | Argonaut theme, Maple Mono NF @ 11pt (cv31–37), hidden titlebar, `macos-option-as-alt = left` (word-delete), tmux keybinds, quick-terminal toggle |
-| **AeroSpace** | 8px inner/outer gaps, `auto-reload-config`, `start-at-login` |
+| **zsh** | speed-tuned oh-my-zsh (`afowler`, `git` plugin, cached compinit), lazy SDKMAN, fnm + pyenv, portable `$HOME` paths; `.zprofile` = arch-agnostic `brew shellenv` + Kiri |
+| **Ghostty** | Argonaut theme, Maple Mono NF @ 14.5pt (cv31–37), hidden titlebar proxy icon, tmux keybinds, quick-terminal toggle |
+| **AeroSpace** | 8px inner/outer gaps, JankyBorders window borders, no start at login |
 | **omp** | opus/sonnet model roles, nerd statusline, advisor + STT, custom `rust-glancer` LSP, `swiftui-expert` agent, global writing rules (`AGENTS.md`), 3 vendored skills |
 
 ---
@@ -80,7 +80,7 @@ Both dirs use omp's **native** `.omp` locations, not `~/.claude/` (which this se
 
 ## Secrets (seeded, git-ignored — fill in real values)
 
-- `~/.zsh_secrets` — `DEEPSEEK_API_KEY`, `ANTHROPIC_API_KEY`
+- `~/.zsh_secrets` — `DEEPSEEK_API_KEY`, `ANTHROPIC_API_KEY`, `GEODD_API_KEY`
 - `~/.omp/agent/models.yml` — litellm gateway key
 - `~/.omp/agent/mcp.json` — obsidian bearer token
 
@@ -93,5 +93,5 @@ Both dirs use omp's **native** `.omp` locations, not `~/.claude/` (which this se
 3. Fill in the three secret files above.
 4. Install prereqs the configs expect: **oh-my-zsh, homebrew, fnm, pyenv**, plus
    optional tools (`rust-glancer` for Rust LSP, `sdoc`, Maple Mono NF font,
-   AeroSpace).
+   AeroSpace, JankyBorders (`borders`)).
 5. Restart Ghostty / `omp`.
